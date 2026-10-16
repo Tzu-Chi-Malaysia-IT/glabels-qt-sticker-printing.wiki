@@ -1,11 +1,10 @@
 # How to print for travel bag
 
 1.  Open the program: in the "\bin\glabels-qt.exe" (For Better and Safer printing, please copy the “gLabels” folder to your computer)<img alt="image" src="https://github.com/user-attachments/assets/e29a4276-11c2-4727-8a07-0af5e0bb6577" />
-2.  Since we are using existing template, just click on Browse, choose “templates\backthatazzup.glabels” 
-<img alt="image" src="https://github.com/user-attachments/assets/1b49912a-6de9-4077-887c-da5649a700f1" />
+2.  Since we are using existing template, just click on Browse, choose “templates\backthatazzup.glabels” <img alt="image" src="https://github.com/user-attachments/assets/1b49912a-6de9-4077-887c-da5649a700f1" />
 3.  So, when the file loads up, it will show up like this <img alt="image" src="https://github.com/user-attachments/assets/7cb8fc76-6ecb-4e00-b63b-64c6f2951531" />
 
-4.  Let’s import our list first, go to “Merge” .<img src="https://github.com/user-attachments/assets/58edaa9f-3d56-45c6-af84-5c13549cf050" />
+4.  Let’s import our list first, go to “Merge”. <img src="https://github.com/user-attachments/assets/58edaa9f-3d56-45c6-af84-5c13549cf050" />
 5.  First thing is choose Format:“Text: Comma Separated Values (CSV), keys on line 1” <img src="docs/images/image5.png" style="width:6.26806in;height:3.38056in" />
 6.  Then we click “Browse” to import our CSV (yup, no Excel) <img src="docs/images/image6.png" style="width:6.26806in;height:3.38056in" />
 7.  After the CSV is read, we can pick the data we want to print by ticking the leftmost, but basically we just click the “Select All” button. <img src="docs/images/image7.png" style="width:6.26806in;height:3.37431in" />
