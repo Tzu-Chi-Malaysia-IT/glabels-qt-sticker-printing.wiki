@@ -1,6 +1,6 @@
 # How to print for travel bag
 
-1.  Open the program: in the "\bin\glabels-qt.exe" (For Better and Safer printing, please copy the “gLabels” folder to your computer)<img alt="image" src="https://github.com/user-attachments/assets/e29a4276-11c2-4727-8a07-0af5e0bb6577" />
+1.  Open the program: in the "\bin\glabels-qt.exe" (For Better and Safer printing, please copy the “gLabels” folder to your computer)<img alt="image" src="https://github.com/Tzu-Chi-Malaysia-IT/glabels-qt-sticker-printing/blob/master/docs/images/image1.png" />
 2.  Since we are using existing template, just click on Browse, choose “templates\backthatazzup.glabels” <img alt="image" src="https://github.com/user-attachments/assets/1b49912a-6de9-4077-887c-da5649a700f1" />
 3.  So, when the file loads up, it will show up like this <img alt="image" src="https://github.com/user-attachments/assets/7cb8fc76-6ecb-4e00-b63b-64c6f2951531" />
 
